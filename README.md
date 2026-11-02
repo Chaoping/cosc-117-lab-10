@@ -1,6 +1,8 @@
 # COSC 117 Lab 10 - Structs and Linked Lists
 
-#### See Moodle for Due Date
+See Brightspace for Due Date
+
+---
 
 ## Introduction and Objectives
 
@@ -91,4 +93,4 @@ When asked to add another student, type `n` to finish input.
 
 ## Submitting Your Lab
 
-Export your document to **PDF**. Submit both your `student_list.c` file and your PDF containing the code snippets and screenshot to Moodle.
+Export your document to **PDF**. Submit both your `student_list.c` file and your PDF containing the code snippets and screenshot to Brightspace.
