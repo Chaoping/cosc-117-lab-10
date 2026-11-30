@@ -4,6 +4,13 @@ See Brightspace for Due Date
 
 ---
 
+> [!Note]
+>
+> Before you attempt the lab, you are encouraged to complete the following exercises on CodeLab:
+>
+> - STRUCTURES
+> - POINTERS
+
 ## Introduction and Objectives
 
 In the previous lab, you worked with basic variables and arrays. While arrays are useful, they have limitations: they have a fixed size.
